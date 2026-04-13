@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- ═══════════════════════ SIDEBAR ═══════════════════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+        <span>IES<strong>University</strong></span>
+      </a>
+      <button class="sidebar-close" id="sidebarClose">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <div class="sidebar-user">
+      <div class="user-avatar-lg">AY</div>
+      <div>
+        <strong>Ayush Yadav</strong>
+        <span>Roll No: 0177EC221022</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="sidebar-link active" data-section="overview">
+        <i class="fas fa-th-large"></i> Dashboard
+      </a>
+      <a href="#" class="sidebar-link" data-section="fees">
+        <i class="fas fa-file-invoice-dollar"></i> Fees
+      </a>
+      <a href="#" class="sidebar-link" data-section="payments">
+        <i class="fas fa-credit-card"></i> Payments
+      </a>
+      <a href="#" class="sidebar-link" data-section="profile">
+        <i class="fas fa-user-circle"></i> Profile
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="index.html" class="sidebar-link logout">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sidebar overlay for mobile -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ═══════════════════════ MAIN ═══════════════════════ -->
+  <div class="dash-main" id="dashMain">
+
+    <!-- Top Navbar -->
+    <header class="dash-header">
+      <div class="dash-header-left">
+        <button class="menu-btn" id="menuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="breadcrumb">
+          <span id="breadcrumbText">Dashboard</span>
+        </div>
+      </div>
+      <div class="dash-header-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="notif-btn" id="notifBtn">
+          <i class="fas fa-bell"></i>
+          <span class="notif-badge">3</span>
+        </button>
+        <div class="user-pill" id="userPill">
+          <div class="user-avatar-sm">AY</div>
+          <span>Ayush Yadav</span>
+          <span id="userEmail">User</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Notification Panel -->
+    <div class="notif-panel" id="notifPanel">
+      <div class="notif-panel-header">
+        <strong>Notifications</strong>
+        <button id="notifClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="notif-item unread">
+        <div class="notif-dot"></div>
+        <div>
+          <p>May fee of ₹4,500 is due in <strong>3 days</strong></p>
+          <small>2 hours ago</small>
+        </div>
+      </div>
+      <div class="notif-item unread">
+        <div class="notif-dot"></div>
+        <div>
+          <p>April payment receipt is ready to download</p>
+          <small>Yesterday</small>
+        </div>
+      </div>
+      <div class="notif-item">
+        <div class="notif-dot muted"></div>
+        <div>
+          <p>Welcome to IES University ! Your account is all set.</p>
+          <small>3 days ago</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════ OVERVIEW SECTION ═══════ -->
+    <section class="dash-section active" id="section-overview">
+      <div class="section-greeting">
+        <div>
+          <h2>Good morning, Ayush 👋</h2>
+          <p>Here's your fee summary for Academic Year 2025–26</p>
+        </div>
+        <div class="academic-badge">
+          <i class="fas fa-calendar-alt"></i>
+          AY 2025–26
+        </div>
+      </div>
+
+      <!-- Overview Cards -->
+      <div class="overview-cards">
+        <div class="ov-card blue">
+          <div class="ov-card-icon"><i class="fas fa-wallet"></i></div>
+          <div class="ov-card-body">
+            <span>Total Fees</span>
+            <strong>₹54,000</strong>
+            <small>Annual fee structure</small>
+          </div>
+          <div class="ov-card-trend up">
+            <i class="fas fa-arrow-up"></i> 12 months
+          </div>
+        </div>
+        <div class="ov-card green">
+          <div class="ov-card-icon"><i class="fas fa-check-circle"></i></div>
+          <div class="ov-card-body">
+            <span>Paid Amount</span>
+            <strong>₹36,000</strong>
+            <small>8 of 12 months cleared</small>
+          </div>
+          <div class="ov-card-trend up">
+            <i class="fas fa-check"></i> 66.7%
+          </div>
+        </div>
+        <div class="ov-card amber">
+          <div class="ov-card-icon"><i class="fas fa-hourglass-half"></i></div>
+          <div class="ov-card-body">
+            <span>Pending Fees</span>
+            <strong>₹18,000</strong>
+            <small>4 months remaining</small>
+          </div>
+          <div class="ov-card-trend down">
+            <i class="fas fa-exclamation"></i> Due Soon
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress -->
+      <div class="progress-section">
+        <div class="progress-card">
+          <div class="progress-header">
+            <strong>Annual Payment Progress</strong>
+            <span class="prog-pct">66.7%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill animated" style="width: 66.7%"></div>
+          </div>
+          <div class="progress-labels">
+            <span>₹0</span>
+            <span>₹54,000</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fee Table -->
+      <div class="table-section">
+        <div class="table-header">
+          <h3>Fee Payment Schedule</h3>
+          <div class="table-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="paid">Paid</button>
+            <button class="filter-btn" data-filter="unpaid">Pending</button>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table class="fee-table" id="feeTable">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>Fee Type</th>
+                <th>Amount</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="paid">
+                <td><span class="month-pill">January 2025</span></td>
+                <td>Tuition + Library</td>
+                <td class="amount">₹4,500</td>
+                <td>Jan 10, 2025</td>
+                <td><span class="status-badge paid">Paid</span></td>
+                <td><button class="action-btn receipt" onclick="downloadReceipt('January 2025')"><i class="fas fa-download"></i> Receipt</button></td>
+              </tr>
+              <tr data-status="paid">
+                <td><span class="month-pill">February 2025</span></td>
+                <td>Tuition + Lab</td>
+                <td class="amount">₹4,500</td>
+                <td>Feb 10, 2025</td>
+                <td><span class="status-badge paid">Paid</span></td>
+                <td><button class="action-btn receipt" onclick="downloadReceipt('February 2025')"><i class="fas fa-download"></i> Receipt</button></td>
+              </tr>
+              <tr data-status="paid">
+                <td><span class="month-pill">March 2025</span></td>
+                <td>Tuition</td>
+                <td class="amount">₹4,500</td>
+                <td>Mar 10, 2025</td>
+                <td><span class="status-badge paid">Paid</span></td>
+                <td><button class="action-btn receipt" onclick="downloadReceipt('March 2025')"><i class="fas fa-download"></i> Receipt</button></td>
+              </tr>
+              <tr data-status="paid">
+                <td><span class="month-pill">April 2025</span></td>
+                <td>Tuition + Sports</td>
+                <td class="amount">₹4,500</td>
+                <td>Apr 10, 2025</td>
+                <td><span class="status-badge paid">Paid</span></td>
+                <td><button class="action-btn receipt" onclick="downloadReceipt('April 2025')"><i class="fas fa-download"></i> Receipt</button></td>
+              </tr>
+              <tr data-status="unpaid">
+                <td><span class="month-pill">May 2025</span></td>
+                <td>Tuition + Library</td>
+                <td class="amount">₹4,500</td>
+                <td>May 10, 2025</td>
+                <td><span class="status-badge unpaid">Pending</span></td>
+                <td><button class="action-btn pay" onclick="openPayModal('May 2025', 4500)"><i class="fas fa-bolt"></i> Pay Now</button></td>
+              </tr>
+              <tr data-status="unpaid">
+                <td><span class="month-pill">June 2025</span></td>
+                <td>Tuition + Lab</td>
+                <td class="amount">₹4,500</td>
+                <td>Jun 10, 2025</td>
+                <td><span class="status-badge unpaid">Pending</span></td>
+                <td><button class="action-btn pay" onclick="openPayModal('June 2025', 4500)"><i class="fas fa-bolt"></i> Pay Now</button></td>
+              </tr>
+              <tr data-status="unpaid">
+                <td><span class="month-pill">July 2025</span></td>
+                <td>Tuition</td>
+                <td class="amount">₹4,500</td>
+                <td>Jul 10, 2025</td>
+                <td><span class="status-badge unpaid">Pending</span></td>
+                <td><button class="action-btn pay" onclick="openPayModal('July 2025', 4500)"><i class="fas fa-bolt"></i> Pay Now</button></td>
+              </tr>
+              <tr data-status="unpaid">
+                <td><span class="month-pill">August 2025</span></td>
+                <td>Tuition + Sports</td>
+                <td class="amount">₹4,500</td>
+                <td>Aug 10, 2025</td>
+                <td><span class="status-badge unpaid">Pending</span></td>
+                <td><button class="action-btn pay" onclick="openPayModal('August 2025', 4500)"><i class="fas fa-bolt"></i> Pay Now</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ FEES SECTION ═══════ -->
+    <section class="dash-section" id="section-fees">
+      <div class="section-greeting">
+        <div>
+          <h2>Fee Structure</h2>
+          <p>Breakdown of all fee categories for AY 2025–26</p>
+        </div>
+      </div>
+      <div class="fee-structure-grid">
+        <div class="fee-struct-card">
+          <div class="fee-struct-icon blue"><i class="fas fa-book"></i></div>
+          <h4>Tuition Fee</h4>
+          <strong>₹3,500 / month</strong>
+          <p>Core academic fee covering all subjects and classroom instruction.</p>
+        </div>
+        <div class="fee-struct-card">
+          <div class="fee-struct-icon teal"><i class="fas fa-flask"></i></div>
+          <h4>Lab Fee</h4>
+          <strong>₹500 / month</strong>
+          <p>Laboratory usage for practical sessions (alternate months).</p>
+        </div>
+        <div class="fee-struct-card">
+          <div class="fee-struct-icon purple"><i class="fas fa-book-open"></i></div>
+          <h4>Library Fee</h4>
+          <strong>₹250 / month</strong>
+          <p>Access to digital and physical library resources.</p>
+        </div>
+        <div class="fee-struct-card">
+          <div class="fee-struct-icon orange"><i class="fas fa-running"></i></div>
+          <h4>Sports Fee</h4>
+          <strong>₹250 / month</strong>
+          <p>Sports facilities and extracurricular activity access.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ PAYMENTS SECTION ═══════ -->
+    <section class="dash-section" id="section-payments">
+      <div class="section-greeting">
+        <div>
+          <h2>Payment History</h2>
+          <p>All transactions for your account</p>
+        </div>
+        <button class="btn-primary small" onclick="alert('Export feature coming soon!')">
+          <i class="fas fa-download"></i> Export PDF
+        </button>
+      </div>
+      <div class="payment-history-list" id="paymentList">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- ═══════ PROFILE SECTION ═══════ -->
+    <section class="dash-section" id="section-profile">
+      <div class="section-greeting">
+        <div>
+          <h2>My Profile</h2>
+          <p>Manage your personal information</p>
+        </div>
+      </div>
+      <div class="profile-layout">
+        <div class="profile-card">
+          <div class="profile-avatar">AY</div>
+          <h3>Ayush Yadav</h3>
+          <p>Computer Science Engineering</p>
+          <div class="profile-badge">Active Student</div>
+        </div>
+        <div class="profile-details">
+          <div class="profile-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" value="Ayush Yadav" id="profileName" />
+              </div>
+              <div class="form-group">
+                <label>Roll Number</label>
+                <input type="text" value="0177EC221022" readonly />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" value="ayush.yadav@college.edu" id="profileEmail" />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" value="+91 6307101985" id="profilePhone" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Department</label>
+                <input type="text" value="Computer Science Engineering" readonly />
+              </div>
+              <div class="form-group">
+                <label>Academic Year</label>
+                <input type="text" value="2025–26 (4rd Year)" readonly />
+              </div>
+            </div>
+            <button class="btn-primary" onclick="saveProfile()">
+              <i class="fas fa-save"></i> Save Changes
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end dash-main -->
+
+  <!-- ═══════════════════════ PAY MODAL ═══════════════════════ -->
+  <div class="modal-overlay" id="payModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i class="fas fa-credit-card"></i></div>
+        <div>
+          <h3>Pay Fee</h3>
+          <p id="modalSubtitle">May 2025 — ₹4,500</p>
+        </div>
+      </div>
+
+      <div class="payment-methods">
+        <label class="pay-method active">
+          <input type="radio" name="payMethod" value="upi" checked />
+          <i class="fas fa-mobile-alt"></i> UPI
+        </label>
+        <label class="pay-method">
+          <input type="radio" name="payMethod" value="card" />
+          <i class="fas fa-credit-card"></i> Card
+        </label>
+        <label class="pay-method">
+          <input type="radio" name="payMethod" value="netbanking" />
+          <i class="fas fa-university"></i> Net Banking
+        </label>
+      </div>
+
+      <!-- UPI Form -->
+      <div class="pay-form active" id="form-upi">
+        <div class="form-group">
+          <label>UPI ID</label>
+          <input type="text" placeholder="yourname@upi" id="upiId" />
+          <span class="field-error" id="upiError"></span>
+        </div>
+      </div>
+
+      <!-- Card Form -->
+      <div class="pay-form" id="form-card">
+        <div class="form-group">
+          <label>Card Number</label>
+          <input type="text" placeholder="1234 5678 9012 3456" id="cardNumber" maxlength="19" />
+          <span class="field-error" id="cardError"></span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Expiry</label>
+            <input type="text" placeholder="MM/YY" id="cardExpiry" maxlength="5" />
+          </div>
+          <div class="form-group">
+            <label>CVV</label>
+            <input type="text" placeholder="123" id="cardCvv" maxlength="3" />
+            <span class="field-error" id="cvvError"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Cardholder Name</label>
+          <input type="text" placeholder="Name on card" id="cardName" />
+        </div>
+      </div>
+
+      <!-- Net Banking Form -->
+      <div class="pay-form" id="form-netbanking">
+        <div class="form-group">
+          <label>Select Bank</label>
+          <select id="bankSelect">
+            <option value="">Choose your bank</option>
+            <option>State Bank of India</option>
+            <option>HDFC Bank</option>
+            <option>ICICI Bank</option>
+            <option>Axis Bank</option>
+            <option>Punjab National Bank</option>
+            <option>Bank of Baroda</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="modal-total">
+        <span>Amount to Pay</span>
+        <strong id="modalAmount">₹4,500</strong>
+      </div>
+
+      <button class="btn-primary full" id="confirmPayBtn" onclick="processPayment()">
+        <i class="fas fa-lock"></i> Confirm & Pay Securely
+      </button>
+      <p class="modal-secure-note"><i class="fas fa-shield-alt"></i> 256-bit SSL encrypted. Your data is safe.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════ SUCCESS TOAST ═══════════════════════ -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Payment successful!</span>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

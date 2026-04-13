@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Fee Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" href="https://t3.ftcdn.net/jpg/04/91/76/62/360_F_491766294_h4j7LbW2YgfbNHhq7F8GboIc1XyBSEY5.jpg" type="image/x-icon" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+        <span>IES<strong>University</strong></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="login.html" class="btn-login">Login</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-bolt"></i>
+        Trusted by 500+ Institutions
+      </div>
+      <h1 class="hero-title">
+        Smart Fee<br />
+        <span class="gradient-text">Portal</span><br />
+        for IES University
+      </h1>
+      <p class="hero-subtitle">
+        Streamline your institution's fee collection, automate reminders,
+        and give students & parents a transparent, real-time payment experience —
+        all in one beautiful dashboard.
+      </p>
+      <div class="hero-actions">
+        <a href="login.html" class="btn-primary">
+          Get Started Free <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#how-it-works" class="btn-ghost">
+          <i class="fas fa-play-circle"></i> See How It Works
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>₹2.4Cr+</strong>
+          <span>Fees Collected</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>50K+</strong>
+          <span>Students Served</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>99.9%</strong>
+          <span>Uptime</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="dashboard-preview">
+        <div class="preview-header">
+          <div class="preview-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="preview-title">Dashboard</span>
+        </div>
+        <div class="preview-cards">
+          <div class="preview-card blue">
+            <i class="fas fa-wallet"></i>
+            <div>
+              <strong>₹24,500</strong>
+              <small>Total Fees</small>
+            </div>
+          </div>
+          <div class="preview-card green">
+            <i class="fas fa-check-circle"></i>
+            <div>
+              <strong>₹18,000</strong>
+              <small>Paid</small>
+            </div>
+          </div>
+          <div class="preview-card amber">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>₹6,500</strong>
+              <small>Pending</small>
+            </div>
+          </div>
+        </div>
+        <div class="preview-bar">
+          <div class="bar-label">
+            <span>Payment Progress</span><span>73%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:73%"></div>
+          </div>
+        </div>
+        <div class="preview-rows">
+          <div class="preview-row">
+            <span>April 2025</span>
+            <span class="badge-paid">Paid</span>
+            <span>₹4,500</span>
+          </div>
+          <div class="preview-row">
+            <span>March 2025</span>
+            <span class="badge-paid">Paid</span>
+            <span>₹4,500</span>
+          </div>
+          <div class="preview-row">
+            <span>May 2025</span>
+            <span class="badge-unpaid">Pending</span>
+            <span>₹4,500</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- ═══════════════════════════ FEATURES ═══════════════════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Why EduPay</div>
+        <h2>Everything You Need to<br /><span class="gradient-text">Manage Fees Effortlessly</span></h2>
+        <p>Four powerful pillars that make fee management a breeze for admins, students, and parents.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-delay="0">
+          <div class="feature-icon-wrap blue">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3>Online Fee Payment</h3>
+          <p>Accept payments via UPI, cards, net banking, and wallets. Instant confirmation and auto-generated receipts.</p>
+          <div class="feature-link">Learn more <i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="feature-card" data-delay="100">
+          <div class="feature-icon-wrap teal">
+            <i class="fas fa-chart-pie"></i>
+          </div>
+          <h3>Student Dashboard</h3>
+          <p>Each student gets a personalized dashboard to track dues, payment history, and download receipts anytime.</p>
+          <div class="feature-link">Learn more <i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="feature-card" data-delay="200">
+          <div class="feature-icon-wrap purple">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Admin Control Panel</h3>
+          <p>Full visibility into collections, defaulters, fee structure management, and bulk notification sending.</p>
+          <div class="feature-link">Learn more <i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="feature-card" data-delay="300">
+          <div class="feature-icon-wrap orange">
+            <i class="fas fa-history"></i>
+          </div>
+          <h3>Payment History</h3>
+          <p>Complete audit trail of every transaction. Filter by date, student, or status. Export to PDF or Excel.</p>
+          <div class="feature-link">Learn more <i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ HOW IT WORKS ═══════════════════════════ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Process</div>
+        <h2>Up and Running in<br /><span class="gradient-text">3 Simple Steps</span></h2>
+        <p>Getting started with EduPay takes minutes, not days.</p>
+      </div>
+      <div class="steps-wrapper">
+        <div class="steps-line"></div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon-wrap">
+              <i class="fas fa-user-plus"></i>
+            </div>
+            <h3>Create Account</h3>
+            <p>Register your institution in under 2 minutes. Set up your fee structure, academic year, and student batches.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon-wrap">
+              <i class="fas fa-bell"></i>
+            </div>
+            <h3>Notify Students</h3>
+            <p>EduPay automatically sends fee reminders via SMS and email. Students log in to view their dues instantly.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon-wrap">
+              <i class="fas fa-check-double"></i>
+            </div>
+            <h3>Collect & Track</h3>
+            <p>Payments reflect in real-time. Generate reports, send receipts, and monitor collection rates effortlessly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Reviews</div>
+        <h2>Loved by Students<br /><span class="gradient-text">& Parents Alike</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card featured">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Pay completely transformed how our college handles fee collection. No more queues, no more confusion — just seamless payments."</p>
+          <div class="testi-author">
+            <div class="testi-avatar blue">RS</div>
+            <div>
+              <strong>Rahul Sharma</strong>
+              <span>Parent, Delhi</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"I can check my fee status and pay in 30 seconds from my phone. The receipts are instant. Absolutely love the dashboard!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar teal">PK</div>
+            <div>
+              <strong>Priya Kulkarni</strong>
+              <span>Student, Pune</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"As an admin, I used to spend hours on fee reconciliation. EduPay does it in seconds. The reports are clean and exportable."</p>
+          <div class="testi-author">
+            <div class="testi-avatar purple">AM</div>
+            <div>
+              <strong>Ayush Yadav</strong>
+              <span>Admin Officer, Bhopal</span>
+            </div>
+            <div class="testi-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CTA BANNER ═══════════════════════════ -->
+  <section class="cta-banner">
+    <div class="cta-orb"></div>
+    <div class="container">
+      <h2>Ready to Simplify Fee Management?</h2>
+      <p>Join 500+ institutions already using Pay. No setup fees. No contracts.</p>
+      <a href="login.html" class="btn-primary large">
+        Start Free Today <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+            <span>IES<strong>University</strong></span>
+          </a>
+          <p>The smartest way to manage institutional fees. Built for the modern education ecosystem.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> ahirwalayush4@gmail.com</li>
+            <li><i class="fas fa-phone"></i> +91 6307101985</li>
+            <li><i class="fas fa-map-marker-alt"></i> Indore, MP, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Ayush Yadav. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
